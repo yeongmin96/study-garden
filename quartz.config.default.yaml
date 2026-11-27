@@ -1,14 +1,14 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: ym study archive
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   prefetch: viewport
   analytics:
     provider: plausible
-  locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  locale: ko-KR
+  baseUrl: study-garden-beige.vercel.app
   ignorePatterns:
     - private
     - templates
